@@ -169,7 +169,6 @@ STACK = [
     ("ai", "#2dd4bf", ["Claude API", "Whisper", "Transformers.js", "fal.ai", "Generative 3D"]),
     ("cloud", "#38bdf8", ["Azure", "Azure DevOps", "CI/CD Pipelines", "Docker", "Git", "IoT"]),
     ("embedded", "#facc15", ["STM32", "Microcontrollers", "Hardware-near C/C++"]),
-    ("craft", "#f472b6", ["Scrum", "Domain-Driven Design", "Unit Testing", "Figma"]),
 ]
 
 

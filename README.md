@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/stack.svg" width="100%" alt="What I work with. Languages: Swift, TypeScript, Python, C, C++, C# / .NET, JavaScript. Web: Angular, React, Next.js, Tailwind CSS, HTML5 / CSS3, Motion, Vite, PWA. iOS: SwiftUI, SwiftData, Swift Charts, WidgetKit, Live Activities, MapKit. Backend: NestJS, FastAPI, Supabase, PostgreSQL, Firebase, Zod. 3D: three.js, React Three Fiber, WebGL, GSAP, Web Audio, Blender. AI: Claude API, Whisper, Transformers.js, fal.ai, generative 3D. Cloud: Azure, Azure DevOps, CI/CD pipelines, Docker, Git, IoT. Embedded: STM32, microcontrollers, hardware-near C/C++. Craft: Scrum, Domain-Driven Design, unit testing, Figma.">
+  <img src="assets/stack.svg" width="100%" alt="What I work with. Languages: Swift, TypeScript, Python, C, C++, C# / .NET, JavaScript. Web: Angular, React, Next.js, Tailwind CSS, HTML5 / CSS3, Motion, Vite, PWA. iOS: SwiftUI, SwiftData, Swift Charts, WidgetKit, Live Activities, MapKit. Backend: NestJS, FastAPI, Supabase, PostgreSQL, Firebase, Zod. 3D: three.js, React Three Fiber, WebGL, GSAP, Web Audio, Blender. AI: Claude API, Whisper, Transformers.js, fal.ai, generative 3D. Cloud: Azure, Azure DevOps, CI/CD pipelines, Docker, Git, IoT. Embedded: STM32, microcontrollers, hardware-near C/C++.">
 </p>
 
 <p align="center">
