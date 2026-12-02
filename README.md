@@ -7,9 +7,5 @@
 </p>
 
 <p align="center">
-  <img src="assets/city.svg" width="100%" alt="Contribution city: my GitHub contributions of the last year drawn as an isometric skyline, one tower per active day. Updated daily.">
-</p>
-
-<p align="center">
   <img src="assets/now.svg" width="100%" alt="Right now: studying Media Informatics (M.Sc.) at Hochschule Düsseldorf, exploring AI-native interfaces (voice, LLMs, generative 3D), drawn to real-time 3D, creative coding and installations.">
 </p>
